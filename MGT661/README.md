@@ -15,6 +15,10 @@ The original report concluded that the roughly balanced severity classes were di
 
 The MLP detected no critical defects at multiclass argmax, and its AP was below the 32.33% critical prevalence. The most-frequent-class baseline achieved 38.33% accuracy. The hypothesis was not supported; adding complexity alone did not solve the original data limitation. This motivates the richer AI4I benchmark. AP and trapezoidal PR-AUC are reported separately because tied probabilities can inflate trapezoidal area. No significance test or independent external validation is claimed. The no-ID RF reproduces the historical no-ID result; the original notebook's first RF also used no-ID features, so the new notebook explicitly fits both configurations. See [Phase 1 notebook](notebooks/MGT661_Phase1_Original_Defect_MLP.ipynb) and [metrics](legacy_results/legacy_model_metrics.csv).
 
+![Phase 1 comparison](legacy_results/legacy_model_comparison.svg)
+
+![Phase 1 confusion matrices](legacy_results/legacy_confusion_matrices.svg)
+
 ## Phase 2 — Run in Codespaces
 From the repository root: `pip install -r MGT661/requirements.txt`, then run `MGT661/notebooks/MGT661_Phase1_Original_Defect_MLP.ipynb` first and `MGT661/notebooks/MGT661_AI4I_MLP_Comparison.ipynb` second. The included CSV is the supplied AI4I 2020 dataset (UCI, https://doi.org/10.24432/C5HS5C; CC BY 4.0). Results export to `MGT661/ai4i_results/`.
 
