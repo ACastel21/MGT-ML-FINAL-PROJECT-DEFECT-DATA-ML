@@ -1,27 +1,47 @@
-# MGT-ML-FINAL-PROJECT-DEFECT-DATA-ML
-MGT 665 ML Final Project- Predicting Manufacturing defects using various models- Castel, Andrey and O'Dell, James
+# Manufacturing Defect Data - Machine Learning
 
-#  MGT 665 Final Project
+This repository is used for two graduate machine learning projects at Northwood University. The MGT 661 project builds on the original MGT 665 manufacturing defect analysis.
 
-##  Objective
-Analyze a manufacturing defect dataset using advanced machine learning to:
-- Predict defect severity using decision trees & random forests
-- Identify association rules via Apriori
-- Recommend operational improvements from defect patterns
+## MGT 665 Final Project (2025)
+Andrey Castel and James O'Dell
 
-##  ML Techniques Used
-- **Decision Trees**: interpretable models for defect cause analysis
-- **Random Forests**: robust, high-accuracy classifier with feature importance
-- **Apriori Algorithm**: reveals frequent defect combinations
-- **K-means**: clusters defect types or timestamps
-- **• Data was retrieved using KaggleHub and includes simulated manufacturing defect entries.
-- **• Visualizations and analysis were performed using tools such as Seaborn, Matplotlib, and Missingno.
+Predicting Manufacturing Defects Using Various Models
 
-## Summary
-This project explores how clustering, classification, and pattern discovery techniques can be applied to improve insights into manufacturing defects, helping identify trends and support quality control decisions.
+The original project used manufacturing defect data from Kaggle to predict defect severity and identify patterns in the data.
 
-##  How to Run
-1. Clone this repo and open in GitHub Codespace
-2. Install requirements:
-   ```bash
-   pip install -r requirements.txt
+- Decision Tree
+- Random Forest
+- Apriori
+- K-means clustering
+
+The original notebooks and data are maintained on the main branch.
+
+## MGT 661 Final Project (2026)
+Andrey Castel
+
+Manufacturing Defect and Failure Prediction Using Neural Networks
+
+This project extends the original analysis by adding a Multilayer Perceptron (MLP) and comparing it with the Decision Tree and Random Forest models.
+
+- Phase 1: Compare the three models using the original defect severity dataset.
+- Phase 2: Compare the same model types using the AI4I 2020 predictive maintenance dataset, which includes both normal and failed observations.
+
+Model performance is compared using Recall, F1, Precision-Recall AUC and ROC-AUC. The Random Forest performed better than the MLP on the primary recall and F1 comparisons in both phases.
+
+[MGT 661 project, notebooks and results](https://github.com/ACastel21/MGT-ML-FINAL-PROJECT-DEFECT-DATA-ML/tree/MGT661-AI4I-Neural-Network/MGT661)
+
+## How to Run
+
+Open the appropriate branch in GitHub Codespaces.
+
+MGT 665:
+```bash
+pip install -r requirements.txt
+```
+
+MGT 661 (MGT661-AI4I-Neural-Network branch):
+```bash
+pip install -r MGT661/requirements.txt
+```
+
+Run the Jupyter notebooks in order.
